@@ -20,7 +20,7 @@ const achievements = [
   {
     icon: '🔬',
     title: 'OCS & GOTS Pioneer',
-    detail: 'Successfully introduced the first OCS & GOTS Audits at Noman Group — a landmark achievement in sustainable certification.',
+    detail: 'Successfully introduced the first OCS & GOTS Audits at Noman Group, a landmark achievement in sustainable certification.',
     highlight: 'Noman Group',
   },
   {
