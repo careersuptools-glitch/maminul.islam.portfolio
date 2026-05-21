@@ -25,7 +25,7 @@ export default function About() {
               A seasoned operations and compliance leader with over <strong className="text-white">19 years</strong> of progressive experience in Bangladesh's garment manufacturing sector. Currently serving as <strong className="text-blue-300">Group General Manager (Operations & Sustainability)</strong> at AJ Group, managing multi-factory operations, sustainability initiatives, and buyer compliance for global brands.
             </p>
             <p className="text-slate-400 leading-relaxed mb-4">
-              Holds an MBA in HRM, LLB, and multiple international certifications in Quality, Environmental, and Occupational Safety Management Systems — ensuring industry-leading standards across all functions.
+              Holds an MBA in HRM, LLB, and multiple international certifications in Quality, Environmental, and Occupational Safety Management Systems, ensuring industry-leading standards across all functions.
             </p>
             <p className="text-slate-400 leading-relaxed">
               Recognized for exceptional audit performance, including a <strong className="text-white">98% Audit Success Rate</strong> and partnerships with top global buyers such as <span className="text-white">Inditex, Walmart, H&M, LPP, and GEMO</span>.
